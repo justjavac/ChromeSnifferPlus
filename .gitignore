@@ -3,3 +3,6 @@
 /.buildpath
 /.idea
 /.vscode
+node_modules/
+dist/
+.extension-js/

@@ -1,0 +1,16 @@
+{
+  "name": "chromesnifferplus",
+  "version": "3.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "extension dev",
+    "dev:firefox": "extension dev --browser=firefox",
+    "dev:edge": "extension dev --browser=edge",
+    "build": "extension build --browser=chrome --zip",
+    "build:firefox": "extension build --browser=firefox --zip",
+    "build:edge": "extension build --browser=edge --zip"
+  },
+  "devDependencies": {
+    "extension": "^4.6.0"
+  }
+}

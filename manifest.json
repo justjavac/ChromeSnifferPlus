@@ -37,5 +37,10 @@
 			"resources": ["js/detector.js"],
 			"matches": ["<all_urls>"]
 		}
-	]
+	],
+	"browser_specific_settings": {
+		"gecko": {
+			"id": "chromesnifferplus@justjavac.github.io"
+		}
+	}
 }
